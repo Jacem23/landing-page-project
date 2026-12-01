@@ -1,0 +1,185 @@
+* {
+    font-family: Roboto, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+}
+
+img {
+    height: 50%;
+}
+
+.box {
+    height: 500px;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-color: rgb(32, 31, 31);
+    gap: 100px;
+}
+
+.description ul {
+    display: flex;
+    gap: 10px;
+}
+
+.description li {
+    font-family: sans-serif;
+    color: rgb(131, 131, 131);
+}
+
+.description .header p {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    font-family: Roboto, sans-serif;
+}
+
+.description .header {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    color: white;
+}
+
+.description .website-info {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    gap: 30px;
+}
+
+.website-info .text {
+    display: flex;
+    flex-direction: column;
+}
+
+.website-info .text > h1 {
+    color: white;
+}
+
+.text h1 {
+    font-size: 35px;
+}
+
+.text p {
+    color: grey;
+}
+
+.website-info > * {
+    flex: 1;
+}
+
+.description button {
+    background-color: blue;
+    color: white;
+    width: 80px;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.information h1 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.information ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.information li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+}
+
+li img {
+    height: 180px;
+}
+
+.quote {
+    background-color: #ffdfe5;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding: 100px;
+}
+
+.quote > * {
+    width: 700px;
+}
+
+.quote .body {
+    font-family: "Lato thin", Montserrat, sans-serif;
+    font-style: italic;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+.quote .author {
+    font-family: sans-serif;
+    font-weight: 700px;
+    text-align: end;
+}
+
+.signup .box {
+    width: 800px;
+    height: 150px;
+    margin: auto;
+    margin-top: 100px;
+    background-color: rgb(98, 135, 255);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 12px;
+}
+.signup .box .text > * {
+    color: white;
+}
+
+.box .text h1 {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.signup .box button {
+    padding: 5px;
+    border-color: white;
+    background-color: rgb(98, 135, 255);
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 7px;
+}
+
+.footer {
+    height: 100px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
